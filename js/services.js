@@ -168,6 +168,24 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "air-duct-cleaning-in-dammam/",
             icon: "fas fa-wind",
             bgClass: "bg-teal-50 text-teal-600"
+        },
+        {
+            title: "صيانة مكيفات بالخبر",
+            url: "ac-maintenance-in-khobar/",
+            icon: "fas fa-wrench",
+            bgClass: "bg-blue-50 text-[#357bcc]"
+        },
+        {
+            title: "تنظيف مكيفات بالخبر",
+            url: "ac-cleaning-in-khobar/",
+            icon: "fas fa-broom",
+            bgClass: "bg-cyan-50 text-cyan-600"
+        },
+        {
+            title: "صيانة مكيفات كونسيلد ومخفي",
+            url: "concealed-ac-maintenance-in-dammam/",
+            icon: "fas fa-layer-group",
+            bgClass: "bg-indigo-50 text-indigo-600"
         }
        
     ];
